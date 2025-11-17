@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer components {
+  .bg-card {
+    background-color: #f0f8ff; /* светлый голубой как в макете */
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+    padding: 1.5rem;
+  }
+
+  .text-accent {
+    color: #3b82f6; /* или другой голубой из макета */
+  }
+
+  .text-accent:hover {
+    color: #2563eb; /* чуть темнее при hover */
+  }
+}
+@layer utilities {
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .object-cover {
+    object-fit: cover;
+  }
+  .rounded-full {
+    border-radius: 9999px;
+  }
+  .w-16 {
+    width: 4rem;
+  }
+  .h-16 {
+    height: 4rem;
+  }
+}
